@@ -8,7 +8,7 @@
 
 ### NICO MEETS SIREN
 
-*Classical red-figure vase aesthetics, custom code-driven animation, and immersive audio architecture—created for [@nicounbound](https://www.instagram.com/nicounbound/).*
+*Classical red-figure vase aesthetics, custom code-driven animation, and immersive audio architecture—created by [@nicounbound](https://www.instagram.com/nicounbound/).*
 
 <br>
 
